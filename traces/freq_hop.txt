@@ -1,0 +1,37 @@
+
+Test with host: default settings
+--------------------------------
+
+Results: the announcement messages do hop frequency on every transmission
+         the packets are spaced by an average of 66.7ms (24 master frames)
+         packets are always transmitted on MF0 (see counterA and counterB)
+         packets are transmitted on subframe 0, 1 or 2, as per PRNG
+
+
+frame t=3842027.26 ch=1 freq=2456.569 snr=42 burst=35 blocks=2 src=host
+90 ae c7 00 01 00 01 00 8e db 01 00 00 00 00 00 08 77 69 00 34 23 00 00 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 78 f1 e9
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 aa 26 80
+
+frame t=3908001.22 ch=0 freq=2426.242 snr=43 burst=36 blocks=2 src=host
+90 ae c7 00 01 00 81 00 8e db 01 00 00 00 00 00 00 b0 29 00 34 24 00 00 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 b6 93 59
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 aa 26 80
+
+frame t=3975364.11 ch=1 freq=2456.567 snr=43 burst=37 blocks=2 src=host
+90 ae c7 00 01 00 01 00 8e db 01 00 00 00 00 00 08 f7 ad 00 34 25 00 00 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 01 d6 9c
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 aa 26 80
+
+frame t=4041338.07 ch=0 freq=2426.243 snr=42 burst=38 blocks=2 src=host
+90 ae c7 00 01 00 81 00 8e db 01 00 00 00 00 00 00 0e 8e 00 34 26 00 00 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 a3 39 ba
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 aa 26 80
+
+[...]
+
+frame t=12647929.22 ch=0 freq=2426.243 snr=46 burst=167 blocks=2 src=host
+90 ae c7 00 01 00 81 00 e8 6b 01 00 00 00 00 00 00 1b a2 00 34 23 00 00 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 6d 32 14
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 aa 26 80
+
+frame t=12715986.57 ch=0 freq=2426.242 snr=45 burst=168 blocks=2 src=host
+90 ae c7 00 01 00 81 00 e8 6b 01 00 00 00 00 00 10 a8 52 00 34 24 00 00 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 88 aa 5d
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 aa 26 80
+
+

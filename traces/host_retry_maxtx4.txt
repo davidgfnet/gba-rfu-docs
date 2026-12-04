@@ -1,0 +1,86 @@
+
+Test with host: Max tx = 4
+--------------------------
+
+Results: the device transmits 4 times (3 retransmissions)
+         the transmitter swaps frequency on every retransmission
+
+
+frame t=5490962.22 ch=0 freq=2426.228 snr=45 burst=346 blocks=4 src=host
+90 ae c7 00 01 a1 81 00 24 5b 03 00 d7 ae 01 06 90 d2 80 00 8d bb d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 c9 46 82   # Frame N-3
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 9f 60 5f 5e 5d 64 63 62 61 68 67 66 65 6c 6b 6a 69 b4 44 97
+90 ae c7 02 70 6f 6e 6d 74 73 72 71 78 77 76 75 7c 7b 7a 79 80 7f 7e 7d 84 83 82 81 88 87 86 85 8c 8b 8a 89 90 8f 8e 5e f6 fb
+90 ae c7 03 8d 94 93 92 91 98 97 96 95 9c 9b 9a 99 a0 9f 9e 9d a4 a3 a2 a1 a8 a7 a6 a5 ac ab aa a9 af ae ad 00 00 00 00 75 0c
+frame t=5491279.04 ch=0 freq=2426.235 snr=36 burst=347 blocks=1 src=client
+90 ae c7 00 01 b4 80 00 d7 ae 00 00 24 5b 00 04 90 d2 80 00 22 00 00 00 b1 de dd dc db e2 e1 e0 df e6 e5 e4 e3 5e ff fe
+
+frame t=5529157.68 ch=0 freq=2426.228 snr=43 burst=348 blocks=4 src=host
+90 ae c7 00 01 a2 81 00 24 5b 03 00 d7 ae 01 03 08 cb c9 00 8d bc d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 ef 7a 2f   # Frame N-2
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a0 67 66 65 64 6b 6a 69 68 6f 6e 6d 6c 73 72 71 70 31 27 ca
+90 ae c7 02 77 76 75 74 7b 7a 79 78 7f 7e 7d 7c 83 82 81 80 87 86 85 84 8b 8a 89 88 8f 8e 8d 8c 93 92 91 90 97 96 95 28 ad de
+90 ae c7 03 94 9b 9a 99 98 9f 9e 9d 9c a3 a2 a1 a0 a7 a6 a5 a4 ab aa a9 a8 af ae ad ac b3 b2 b1 b0 b6 b5 b4 00 00 00 ff d3 58
+frame t=5529474.45 ch=0 freq=2426.235 snr=42 burst=349 blocks=1 src=client
+90 ae c7 00 01 b7 80 00 d7 ae 00 00 24 5b 00 01 08 cb c9 00 22 00 00 00 b4 f3 f2 f1 f0 f7 f6 f5 f4 fb fa f9 f8 4c f0 ed
+
+frame t=5540963.55 ch=1 freq=2456.543 snr=42 burst=350 blocks=4 src=host
+90 ae c7 00 01 a3 01 00 24 5b 03 00 d7 ae 01 04 90 7a 84 00 8d bd d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 4f 90 57   # Frame N-1
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a1 6e 6d 6c 6b 72 71 70 6f 76 75 74 73 7a 79 78 77 8c 05 50
+90 ae c7 02 7e 7d 7c 7b 82 81 80 7f 86 85 84 83 8a 89 88 87 8e 8d 8c 8b 92 91 90 8f 96 95 94 93 9a 99 98 97 9e 9d 9c 6c 1a 12
+90 ae c7 03 9b a2 a1 a0 9f a6 a5 a4 a3 aa a9 a8 a7 ae ad ac ab b2 b1 b0 af b6 b5 b4 b3 ba b9 b8 b7 bd bc bb 00 00 00 c2 5c 63
+frame t=5541280.23 ch=1 freq=2456.563 snr=47 burst=351 blocks=1 src=client
+90 ae c7 00 01 b4 08 00 d7 ae 00 00 24 5b 00 02 90 7a 84 00 22 00 00 00 b1 de dd dc db e2 e1 e0 df e6 e5 e4 e3 d7 b2 b2
+
+frame t=5556936.19 ch=1 freq=2456.543 snr=42 burst=352 blocks=4 src=host
+90 ae c7 00 01 a4 01 00 24 5b 03 00 d7 ae 01 06 88 5e a1 00 8d be d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 2f 37 1f   # Frame N
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a2 75 74 73 72 79 78 77 76 7d 7c 7b 7a 81 80 7f 7e b3 8f a6
+90 ae c7 02 85 84 83 82 89 88 87 86 8d 8c 8b 8a 91 90 8f 8e 95 94 93 92 99 98 97 96 9d 9c 9b 9a a1 a0 9f 9e a5 a4 a3 90 55 b3
+90 ae c7 03 a2 a9 a8 a7 a6 ad ac ab aa b1 b0 af ae b5 b4 b3 b2 b9 b8 b7 b6 bd bc bb ba c1 c0 bf be c4 c3 c2 00 00 00 fe d6 c6
+
+frame t=5559019.58 ch=0 freq=2426.228 snr=43 burst=353 blocks=4 src=host
+90 ae c7 00 01 a4 81 00 24 5b 03 00 d7 ae 01 06 c0 bd 42 00 8d bf d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 73 46 8c   # Frame N (1st rtx)
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a2 75 74 73 72 79 78 77 76 7d 7c 7b 7a 81 80 7f 7e b3 8f a6
+90 ae c7 02 85 84 83 82 89 88 87 86 8d 8c 8b 8a 91 90 8f 8e 95 94 93 92 99 98 97 96 9d 9c 9b 9a a1 a0 9f 9e a5 a4 a3 90 55 b3
+90 ae c7 03 a2 a9 a8 a7 a6 ad ac ab aa b1 b0 af ae b5 b4 b3 b2 b9 b8 b7 b6 bd bc bb ba c1 c0 bf be c4 c3 c2 00 00 00 fe d6 c6
+
+frame t=5561797.43 ch=1 freq=2456.543 snr=40 burst=354 blocks=4 src=host
+90 ae c7 00 01 a4 01 00 24 5b 03 00 d7 ae 01 07 00 6a 07 00 8d c0 d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 57 e4 aa   # Frame N (2nd rtx)
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a2 75 74 73 72 79 78 77 76 7d 7c 7b 7a 81 80 7f 7e b3 8f a6
+90 ae c7 02 85 84 83 82 89 88 87 86 8d 8c 8b 8a 91 90 8f 8e 95 94 93 92 99 98 97 96 9d 9c 9b 9a a1 a0 9f 9e a5 a4 a3 90 55 b3
+90 ae c7 03 a2 a9 a8 a7 a6 ad ac ab aa b1 b0 af ae b5 b4 b3 b2 b9 b8 b7 b6 bd bc bb ba c1 c0 bf be c4 c3 c2 00 00 00 fe d6 c6
+
+frame t=5565964.20 ch=0 freq=2426.228 snr=45 burst=355 blocks=4 src=host
+90 ae c7 00 01 a4 81 00 24 5b 03 00 d7 ae 01 07 50 d4 0e 00 8d c1 d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 9a b4 cb   # Frame N (3rd rtx)
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a2 75 74 73 72 79 78 77 76 7d 7c 7b 7a 81 80 7f 7e b3 8f a6
+90 ae c7 02 85 84 83 82 89 88 87 86 8d 8c 8b 8a 91 90 8f 8e 95 94 93 92 99 98 97 96 9d 9c 9b 9a a1 a0 9f 9e a5 a4 a3 90 55 b3
+90 ae c7 03 a2 a9 a8 a7 a6 ad ac ab aa b1 b0 af ae b5 b4 b3 b2 b9 b8 b7 b6 bd bc bb ba c1 c0 bf be c4 c3 c2 00 00 00 fe d6 c6
+
+frame t=5572908.84 ch=1 freq=2456.558 snr=40 burst=356 blocks=4 src=host
+90 ae c7 00 01 a5 01 00 24 5b 03 00 d7 ae 01 00 80 c3 7a 00 8d c2 d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 b5 fc 18   # Frame N+1
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a3 7c 7b 7a 79 80 7f 7e 7d 84 83 82 81 88 87 86 85 ea 90 aa
+90 ae c7 02 8c 8b 8a 89 90 8f 8e 8d 94 93 92 91 98 97 96 95 9c 9b 9a 99 a0 9f 9e 9d a4 a3 a2 a1 a8 a7 a6 a5 ac ab aa ce 2b 49
+90 ae c7 03 a9 b0 af ae ad b4 b3 b2 b1 b8 b7 b6 b5 bc bb ba b9 c0 bf be bd c4 c3 c2 c1 c8 c7 c6 c5 cb ca c9 00 00 00 3c 75 78
+
+frame t=5575686.68 ch=0 freq=2426.231 snr=45 burst=357 blocks=4 src=host
+90 ae c7 00 01 a5 81 00 24 5b 03 00 d7 ae 01 00 c0 96 77 00 8d c3 d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 7b e3 90   # Frame N+1 (1st rtx)
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a3 7c 7b 7a 79 80 7f 7e 7d 84 83 82 81 88 87 86 85 ea 90 aa
+90 ae c7 02 8c 8b 8a 89 90 8f 8e 8d 94 93 92 91 98 97 96 95 9c 9b 9a 99 a0 9f 9e 9d a4 a3 a2 a1 a8 a7 a6 a5 ac ab aa ce 2b 49
+90 ae c7 03 a9 b0 af ae ad b4 b3 b2 b1 b8 b7 b6 b5 bc bb ba b9 c0 bf be bd c4 c3 c2 c1 c8 c7 c6 c5 cb ca c9 00 00 00 3c 75 78
+
+frame t=5579159.00 ch=1 freq=2456.558 snr=42 burst=358 blocks=4 src=host
+90 ae c7 00 01 a5 01 00 24 5b 03 00 d7 ae 01 01 08 3c 6d 00 8d c4 d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 e3 be fe   # Frame N+1 (2nd rtx)
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a3 7c 7b 7a 79 80 7f 7e 7d 84 83 82 81 88 87 86 85 ea 90 aa
+90 ae c7 02 8c 8b 8a 89 90 8f 8e 8d 94 93 92 91 98 97 96 95 9c 9b 9a 99 a0 9f 9e 9d a4 a3 a2 a1 a8 a7 a6 a5 ac ab aa ce 2b 49
+90 ae c7 03 a9 b0 af ae ad b4 b3 b2 b1 b8 b7 b6 b5 bc bb ba b9 c0 bf be bd c4 c3 c2 c1 c8 c7 c6 c5 cb ca c9 00 00 00 3c 75 78
+
+frame t=5581936.85 ch=0 freq=2426.228 snr=44 burst=359 blocks=4 src=host
+90 ae c7 00 01 a5 81 00 24 5b 03 00 d7 ae 01 01 48 78 da 00 8d c5 d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 f7 06 33   # Frame N+1 (3rd rtx)
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a3 7c 7b 7a 79 80 7f 7e 7d 84 83 82 81 88 87 86 85 ea 90 aa
+90 ae c7 02 8c 8b 8a 89 90 8f 8e 8d 94 93 92 91 98 97 96 95 9c 9b 9a 99 a0 9f 9e 9d a4 a3 a2 a1 a8 a7 a6 a5 ac ab aa ce 2b 49
+90 ae c7 03 a9 b0 af ae ad b4 b3 b2 b1 b8 b7 b6 b5 bc bb ba b9 c0 bf be bd c4 c3 c2 c1 c8 c7 c6 c5 cb ca c9 00 00 00 3c 75 78
+
+frame t=5590270.41 ch=1 freq=2456.556 snr=41 burst=360 blocks=4 src=host
+90 ae c7 00 01 a6 01 00 24 5b 03 00 d7 ae 01 02 88 f7 55 00 8d c6 d7 ae 00 00 00 00 00 00 69 4c 7f ff 61 52 6b 6e 62 62 84 8f   # Frame N+2
+90 ae c7 01 61 4c 77 00 00 00 00 74 73 6f 48 00 00 00 00 00 00 00 a4 83 82 81 80 87 86 85 84 8b 8a 89 88 8f 8e 8d 8c d4 f5 f6
+90 ae c7 02 93 92 91 90 97 96 95 94 9b 9a 99 98 9f 9e 9d 9c a3 a2 a1 a0 a7 a6 a5 a4 ab aa a9 a8 af ae ad ac b3 b2 b1 70 6a 99
+90 ae c7 03 b0 b7 b6 b5 b4 bb ba b9 b8 bf be bd bc c3 c2 c1 c0 c7 c6 c5 c4 cb ca c9 c8 cf ce cd cc d2 d1 d0 00 00 00 91 b0 43
+
