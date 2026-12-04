@@ -47,7 +47,7 @@ Logic data -> AM modulator (60%) -> Filter -> RF modulator -> Antenna
 
 As per datasheet we also know the sending rate is ~5Mbit/sec.
 
-![MC13190 diagram)(/images/mc13190.png)
+![MC13190 diagram](images/mc13190.png)
 
 ### Frequency hopping
 
